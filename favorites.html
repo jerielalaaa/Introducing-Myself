@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay's Favorites</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* --- Custom Styles for this page --- */
+
+        .section-card {
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            padding: 20px;
+            height: 100%; /* Make cards equal height in row */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h4 {
+            color: #6c5ce7; /* Matching the vibe color */
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Styling the list items to hold image + text side-by-side */
+        .item-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            background: rgba(255,255,255,0.6);
+            padding: 8px;
+            border-radius: 10px;
+            transition: transform 0.2s;
+        }
+
+        /* Hover effect for list items */
+        .item-list li:hover {
+            transform: translateX(5px);
+            background: white;
+        }
+
+        /* Styling for the thumbnail images */
+        .item-img {
+            width: 50px;
+            height: 70px; /* Portrait ratio looks good for posters */
+            object-fit: cover;
+            border-radius: 6px;
+            margin-right: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Square images for food/hobbies look better */
+        .item-img.square {
+            height: 50px;
+        }
+
+        .item-text {
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container py-5">
+        <div class="card shadow-lg p-4 mx-auto" style="max-width: 900px; background: rgba(255,255,255,0.9);">
+            
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" style="color: #333;">Get To Know Me Better</h2>
+                <p class="text-muted">My personal picks and favorite things.</p>
+            </div>
+
+            <div class="row g-4"> <div class="col-md-6">
+                    <div class="section-card">
+                        <h4 class="border-bottom pb-2">TV Shows</h4>
+                        <ul class="list-unstyled item-list">
+                            <li>
+                                <img src="gossipgirl.jpg" alt="Gossip Girl" class="item-img">
+                                <span class="item-text">Gossip Girl</span>
+                            </li>
+                            <li>
+                                <img src="tvd.jpg" alt="TVD" class="item-img">
+                                <span class="item-text">The Vampire Diaries</span>
+                            </li>
+                            <li>
+                                <img src="screamqueens.jpg" alt="Scream Queens" class="item-img">
+                                <span class="item-text">Scream Queens</span>
+                            </li>
+                            <li>
+                                <img src="tsitp.jpg" alt="TSITP" class="item-img">
+                                <span class="item-text">The Summer I Turned Pretty</span>
+                            </li>
+                            <li>
+                                <img src="heatedrivalry.jpg" alt="Heated Rivalry" class="item-img">
+                                <span class="item-text">Heated Rivalry</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="section-card">
+                        <h4 class="border-bottom pb-2"> Movies</h4>
+                        <ul class="list-unstyled item-list">
+                            <li>
+                                <img src="mebeforeyou.jpg" alt="Me Before You" class="item-img">
+                                <span class="item-text">Me Before You</span>
+                            </li>
+                            <li>
+                                <img src="lalaland.png" alt="La La Land" class="item-img">
+                                <span class="item-text">La La Land</span>
+                            </li>
+                            <li>
+                                <img src="pobaw.jpg" alt="Perks" class="item-img">
+                                <span class="item-text">Perks of Being a Wallflower</span>
+                            </li>
+                            <li>
+                                <img src="thenotebook.jpg" alt="The Notebook" class="item-img">
+                                <span class="item-text">The Notebook</span>
+                            </li>
+                            <li>
+                                <img src="htlagi10d.jpg" alt="How to lose a guy" class="item-img">
+                                <span class="item-text">How to Lose a Guy in 10 Days</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="section-card">
+                        <h4 class="border-bottom pb-2"> Favorite Food</h4>
+                        <ul class="list-unstyled item-list">
+                            <li>
+                                <img src="glazedsalmon.jpg" alt="Salmon" class="item-img square">
+                                <span class="item-text">Glazed Salmon</span>
+                            </li>
+                            <li>
+                                <img src="pesto.jpg" alt="Pesto" class="item-img square">
+                                <span class="item-text">Pesto</span>
+                            </li>
+                            <li>
+                                <img src="snb.jpg" alt="Sinigang" class="item-img square">
+                                <span class="item-text">Sinigang na Baboy</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="section-card">
+                        <h4 class="border-bottom pb-2"> Current Top Artist</h4>
+                        <ul class="list-unstyled item-list">
+                            <li>
+                                <img src="ldr.jpg" alt="Gaming" class="item-img square">
+                                <span class="item-text">Lana Del Rey</span>
+                            </li>
+                            <li>
+                                <img src="od.jpg" alt="Watching TV" class="item-img square">
+                                <span class="item-text">Olivia Dean</span>
+                            </li>
+                            <li>
+                                <img src="dc.jpg" alt="Running" class="item-img square">
+                                <span class="item-text">Daniel Caesar</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div> <div class="text-center mt-5">
+                <a href="index.html" class="btn btn-dark rounded-pill px-5 py-2 shadow">⬅ Back to Profile</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
